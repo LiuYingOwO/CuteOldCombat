@@ -12,10 +12,11 @@ plugins {
 
 rootProject.name = 'CuteOldCombat'
 
-include 'core:plugin',
-        'core:nms:nms-adapter',
-        'core:nms:nms-v1_20_R4',
-        'core:nms:nms-v1_21_R7',
-        'core:nms:nms-v26_1',
-        'core:nms:nms-v26_2',
-        'core:nms:nms-v26_3'
+include 'CuteOldCombat-plugin',
+        'CuteOldCombat-nms:nms-adapter',
+        'CuteOldCombat-nms:nms-v1_20_R4',
+        'CuteOldCombat-nms:nms-v1_21_R7',
+        'CuteOldCombat-nms:nms-v26_1',
+        'CuteOldCombat-nms:nms-v26_2',
+        'CuteOldCombat-nms:nms-v26_3'
+

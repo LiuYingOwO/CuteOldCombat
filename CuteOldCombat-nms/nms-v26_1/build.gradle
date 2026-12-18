@@ -3,7 +3,7 @@ plugins {
 }
 
 dependencies {
-    compileOnly project(':core:nms:nms-adapter')
+    compileOnly project(':CuteOldCombat-nms:nms-adapter')
 
     paperweight.paperDevBundle("26.1.2.build.+")
 }
@@ -19,11 +19,11 @@ tasks.named('jar') {
 }
 
 // 26.x dev bundles are consumed in Mojang namespace and do not provide reobf options.
-tasks.named("reobfJar") {
+tasks.getByName("reobfJar") {
     enabled = false
 }
 
-configurations.named("reobf") {
+configurations.getByName("reobf") {
     canBeConsumed = false
 }
 

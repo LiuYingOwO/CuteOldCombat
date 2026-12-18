@@ -37,19 +37,19 @@ jobs:
         run: chmod +x gradlew
 
       - name: Build plugin
-        run: ./gradlew :core:plugin:shadowJar --parallel --build-cache
+        run: ./gradlew :CuteOldCombat-plugin:shadowJar --parallel --build-cache
 
       - name: Prepare release jar
         run: |
           mkdir -p dist
-          JAR=$(find core/plugin/build/libs -maxdepth 1 -type f -name "*.jar" \
+          JAR=$(find build/libs -maxdepth 1 -type f -name "*.jar" \
             ! -name "*-sources.jar" \
             ! -name "*-javadoc.jar" \
             ! -name "*-plain.jar" \
             | head -n 1)
 
           if [ -z "$JAR" ]; then
-            echo "No plugin jar found in core/plugin/build/libs"
+            echo "No plugin jar found in build/libs"
             exit 1
           fi
 

@@ -5,7 +5,6 @@ import me.liuyingowo.oldcombat.nms.bridge.LegacyCombatBridge;
 import net.bytebuddy.asm.Advice;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.minecraft.world.entity.player.Player;
-
 public final class LegacyDamageAdvice {
 
     private LegacyDamageAdvice() {

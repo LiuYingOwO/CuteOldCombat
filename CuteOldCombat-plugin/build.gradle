@@ -25,11 +25,13 @@ dependencies {
     implementation("net.bytebuddy:byte-buddy:1.18.11")
     implementation("net.bytebuddy:byte-buddy-agent:1.18.11")
 
-    implementation project(':core:nms:nms-adapter')
+    implementation project(':CuteOldCombat-nms:nms-adapter')
+
+    implementation fileTree(dir: '../libs', include: ['*.jar'])
 
     rootProject.subprojects
             .findAll {
-                it.parent?.path == ':core:nms'
+                it.parent?.path == ':CuteOldCombat-nms'
                         && it.name.startsWith('nms-')
                         && it.name != 'nms-adapter'
             }
@@ -59,5 +61,4 @@ tasks.named('shadowJar') {
 tasks.named('assemble') {
     dependsOn tasks.named('shadowJar')
 }
-
 

@@ -23,10 +23,11 @@ subprojects {subproject ->
         mavenLocal()
     }
 
-    if (subproject.path.startsWith(":core:nms:")) {
+    if (subproject.path.startsWith(":CuteOldCombat-nms:")) {
         dependencies {
             compileOnly("net.bytebuddy:byte-buddy:1.18.11")
             compileOnly("net.bytebuddy:byte-buddy-agent:1.18.11")
+            compileOnly rootProject.fileTree(dir: 'libs', include: ['*.jar'])
         }
     }
 }

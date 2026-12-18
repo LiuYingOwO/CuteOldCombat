@@ -3,7 +3,7 @@ plugins {
 }
 
 dependencies {
-    compileOnly project (":core:nms:nms-adapter")
+    compileOnly project (":CuteOldCombat-nms:nms-adapter")
 
     paperweight.paperDevBundle("26.3.build.+")
 }
@@ -18,11 +18,11 @@ tasks.named('jar') {
     layout.buildDirectory.set(rootProject.layout.buildDirectory.dir("module/nms-26_3"))
 }
 
-tasks.named("reobfJar") {
+tasks.getByName("reobfJar") {
     enabled = false
 }
 
-configurations.named("reobf") {
+configurations.getByName("reobf") {
     canBeConsumed = false
 }
 
