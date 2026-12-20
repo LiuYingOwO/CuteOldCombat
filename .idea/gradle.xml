@@ -8,15 +8,14 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
-            <option value="$PROJECT_DIR$/core" />
-            <option value="$PROJECT_DIR$/core/nms" />
-            <option value="$PROJECT_DIR$/core/nms/nms-adapter" />
-            <option value="$PROJECT_DIR$/core/nms/nms-v1_20_R4" />
-            <option value="$PROJECT_DIR$/core/nms/nms-v1_21_R7" />
-            <option value="$PROJECT_DIR$/core/nms/nms-v26_1" />
-            <option value="$PROJECT_DIR$/core/nms/nms-v26_2" />
-            <option value="$PROJECT_DIR$/core/nms/nms-v26_3" />
-            <option value="$PROJECT_DIR$/core/plugin" />
+            <option value="$PROJECT_DIR$/CuteOldCombat-nms" />
+            <option value="$PROJECT_DIR$/CuteOldCombat-nms/nms-adapter" />
+            <option value="$PROJECT_DIR$/CuteOldCombat-nms/nms-v1_20_R4" />
+            <option value="$PROJECT_DIR$/CuteOldCombat-nms/nms-v1_21_R7" />
+            <option value="$PROJECT_DIR$/CuteOldCombat-nms/nms-v26_1" />
+            <option value="$PROJECT_DIR$/CuteOldCombat-nms/nms-v26_2" />
+            <option value="$PROJECT_DIR$/CuteOldCombat-nms/nms-v26_3" />
+            <option value="$PROJECT_DIR$/CuteOldCombat-plugin" />
           </set>
         </option>
       </GradleProjectSettings>
